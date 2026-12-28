@@ -15,10 +15,10 @@ spec:
     spec:
       containers:
         - name: flask-backend
-          image: wolfaman0/flask-backend:v1.0.0
+          image: wolfaman0/flask-backend:v1.0.1
           env:
             - name: APP_VERSION
-              value: "v1.0.0"
+              value: "v1.0.1"
           ports:
             - containerPort: 5000
           resources:
